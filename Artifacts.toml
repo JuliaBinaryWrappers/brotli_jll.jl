@@ -1,160 +1,160 @@
 [[brotli]]
 arch = "aarch64"
-git-tree-sha1 = "674b42b4725e390d6209dd83f6a1d77dcbf6a6ca"
+git-tree-sha1 = "33f79b6f055ffd6462dcdefd035c621cb0875503"
 os = "macos"
 
     [[brotli.download]]
-    sha256 = "8b3ce942e025a3a9e5352ec202ff935f583fa2d6339ed0e7ee3e3c72a43ad239"
-    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.0+0/brotli.v1.2.0.aarch64-apple-darwin.tar.gz"
+    sha256 = "75f865e750a258965cf9e87aba1a58c3e1eaa9b797e8d6263c17d419cb678bbc"
+    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+0/brotli.v1.2.1.aarch64-apple-darwin.tar.gz"
 [[brotli]]
 arch = "aarch64"
-git-tree-sha1 = "5ffa43bfaac8a3a9726518a2d1ca2ca1c9454737"
+git-tree-sha1 = "85794fc0eed728794743677107116b271ad6c769"
 libc = "glibc"
 os = "linux"
 
     [[brotli.download]]
-    sha256 = "13d04fbe4046859519b09a573d7add8cca13e39b6b7ed07161a4c81e0d262e68"
-    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.0+0/brotli.v1.2.0.aarch64-linux-gnu.tar.gz"
+    sha256 = "357c8168d0fae09766a8fffcab77ae26cfd90352957ffb4f7d68a095a4e928d1"
+    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+0/brotli.v1.2.1.aarch64-linux-gnu.tar.gz"
 [[brotli]]
 arch = "aarch64"
-git-tree-sha1 = "449a6e2f14339f2d1b7c9cc79edde26d41af2fb0"
+git-tree-sha1 = "962e0162306e8693432d9ee81416086dcb957fd5"
 libc = "musl"
 os = "linux"
 
     [[brotli.download]]
-    sha256 = "db179fe4a2a79d80d0adf59484b785c55531d1fc19a886852e2d707fd2e765c5"
-    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.0+0/brotli.v1.2.0.aarch64-linux-musl.tar.gz"
+    sha256 = "2f1efd4a76abb5099be83b08ebf338f35b7f06d8d933f1679f74ed39719e381b"
+    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+0/brotli.v1.2.1.aarch64-linux-musl.tar.gz"
 [[brotli]]
 arch = "aarch64"
-git-tree-sha1 = "9e759323dbd4c47461cba676afa5fefb55d3b9fd"
+git-tree-sha1 = "125c90427b26fadfafe85c3642acc81525d73b76"
 os = "freebsd"
 
     [[brotli.download]]
-    sha256 = "b7a5c2ae9fca39ebf59ec1856de183fbf946ba57840f5cd87a75285294ab3d21"
-    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.0+0/brotli.v1.2.0.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "6417704965801c733fd398da5d75ed0173e9e9b45ecc208ed75a8f8a21ac78fe"
+    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+0/brotli.v1.2.1.aarch64-unknown-freebsd.tar.gz"
 [[brotli]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "1d79f6199a58a6eb19c62ffed9b7039c47341dd2"
+git-tree-sha1 = "15fe2e596fe26664c2d5020c2681f2be714e74ca"
 libc = "glibc"
 os = "linux"
 
     [[brotli.download]]
-    sha256 = "8a0832b15eacaa822dbb6dc7b52554574899a8e7cb5b26f158310a7130b309bf"
-    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.0+0/brotli.v1.2.0.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "b22f91c1fcf2468bc0ee5ac5a13eca4b24cd71f1f3a56798c9000326488732ce"
+    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+0/brotli.v1.2.1.armv6l-linux-gnueabihf.tar.gz"
 [[brotli]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "abd457b7d3f0cfdf43d8df39071b3369c0ae8964"
+git-tree-sha1 = "8f13967213c50cbe943d678522385315229ebe9d"
 libc = "musl"
 os = "linux"
 
     [[brotli.download]]
-    sha256 = "363e28f4c2dc29b9d5f2a864c68c88f66c22487c1f82615fade5b8c253e962fa"
-    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.0+0/brotli.v1.2.0.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "e10eddc581c082d1a0e2f6c88ea51e5ddf9fbf9b8c6afd6fba48a4105ec6d6c4"
+    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+0/brotli.v1.2.1.armv6l-linux-musleabihf.tar.gz"
 [[brotli]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "29519952ccbe0088fe1aba5db396dc7561211bbb"
+git-tree-sha1 = "ec421bf37511286afad86909788c4d4d98cf6efc"
 libc = "glibc"
 os = "linux"
 
     [[brotli.download]]
-    sha256 = "f68d16672d3c53444f707ce8efe8693b8f9a7bda8db093c405ca67d89f565832"
-    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.0+0/brotli.v1.2.0.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "6e6a7a3648ca331ccab3f6b4cbfed6be0306c0458568a50aad4afc982b7dcde5"
+    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+0/brotli.v1.2.1.armv7l-linux-gnueabihf.tar.gz"
 [[brotli]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "2b793344bc862938cb5be36dd2ff6031f24bf92a"
+git-tree-sha1 = "cb028d1993af969ecaa76b810c3656d4c9874fe7"
 libc = "musl"
 os = "linux"
 
     [[brotli.download]]
-    sha256 = "f68053f25e68564423a04b7fe99af25914cda72aff62ab6500e1450240c9df61"
-    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.0+0/brotli.v1.2.0.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "f386afaa2e006f6c57067de281e83f1e81e62eaa984041f6f67cd8622575e2cd"
+    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+0/brotli.v1.2.1.armv7l-linux-musleabihf.tar.gz"
 [[brotli]]
 arch = "i686"
-git-tree-sha1 = "42a7ad061abeff47a894e8321b1fbc61612bb25c"
+git-tree-sha1 = "8da220cb61da1ba6f147463305e81b8d5f18946d"
 libc = "glibc"
 os = "linux"
 
     [[brotli.download]]
-    sha256 = "75eebe1858f7afea718a32bea28b5dc2d2fbe612df536fdb673a0e6815b1e063"
-    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.0+0/brotli.v1.2.0.i686-linux-gnu.tar.gz"
+    sha256 = "d70a90fb9a6c62e633f08226774b32451bb8e571645b30e63cd8bc249b7d7d45"
+    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+0/brotli.v1.2.1.i686-linux-gnu.tar.gz"
 [[brotli]]
 arch = "i686"
-git-tree-sha1 = "fc8233b8c674216f3d48dda1dc57ea4e137628da"
+git-tree-sha1 = "368b8fcef308dc25f54d2e6991dfbd7e10f0fd81"
 libc = "musl"
 os = "linux"
 
     [[brotli.download]]
-    sha256 = "b8a4dcf6a633cebcea013db1604316f0644e3b21d24e90dcba3621864c1043f0"
-    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.0+0/brotli.v1.2.0.i686-linux-musl.tar.gz"
+    sha256 = "71b364adcceae89d11ac31e992fa084b7d55ba99d6f70c4d2dca7de6c97baae2"
+    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+0/brotli.v1.2.1.i686-linux-musl.tar.gz"
 [[brotli]]
 arch = "i686"
-git-tree-sha1 = "8a6e85d516c294100678e190b0ad9c92621a9845"
+git-tree-sha1 = "4c92b5a877f90f0dbca66716a32a894acc0de905"
 os = "windows"
 
     [[brotli.download]]
-    sha256 = "1869694e75dc36efc5cb0fd4ab6155cec794968b89f05d8fc91f308eb049256e"
-    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.0+0/brotli.v1.2.0.i686-w64-mingw32.tar.gz"
+    sha256 = "1901b1d2979cdd0ea081fed37c465351f392e0b908f8faf2a1115825b67545f5"
+    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+0/brotli.v1.2.1.i686-w64-mingw32.tar.gz"
 [[brotli]]
 arch = "powerpc64le"
-git-tree-sha1 = "4ab5bf1ac18510dcebf33d677b3ac855b597bcdf"
+git-tree-sha1 = "bda20ffc30d7567b1cb34235e3571a95abca334c"
 libc = "glibc"
 os = "linux"
 
     [[brotli.download]]
-    sha256 = "f9605f4779131b1c68aeba41e0c979f138291bc6620fa27b399dbad74423970e"
-    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.0+0/brotli.v1.2.0.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "ca4b791b46315e774ecd6bb9bc6a7c1fca4c5d60de05f8302b4346952d6545e2"
+    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+0/brotli.v1.2.1.powerpc64le-linux-gnu.tar.gz"
 [[brotli]]
 arch = "riscv64"
-git-tree-sha1 = "b5d06ad7d85fd76627cdb5949cdc8cedeeb3463d"
+git-tree-sha1 = "56fef8070d76ba74e947cb1437e3c5fa69117715"
 libc = "glibc"
 os = "linux"
 
     [[brotli.download]]
-    sha256 = "16951ff7c08dadf1c1dc3c1858eaf10fdf5c671c58a1e9161cb7a4625297dac7"
-    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.0+0/brotli.v1.2.0.riscv64-linux-gnu.tar.gz"
+    sha256 = "7a2d97c523a5106d3178ff5e72a110654bbb4c9b2319d682c10daea3af1dd023"
+    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+0/brotli.v1.2.1.riscv64-linux-gnu.tar.gz"
 [[brotli]]
 arch = "x86_64"
-git-tree-sha1 = "8147c57be89712b9e59a09c026388f0e6fa4140e"
+git-tree-sha1 = "d6a8b6dbef9994c43374d12a587bbbaf96f6b45e"
 os = "macos"
 
     [[brotli.download]]
-    sha256 = "4d1fd28013c1917e87a74e416a7e427efdd572070051e1765e48cc99a72f4027"
-    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.0+0/brotli.v1.2.0.x86_64-apple-darwin.tar.gz"
+    sha256 = "a219a8c323d254cd7099db9618ffb3d9d8ee84f38edb4c3140cca76b579569c0"
+    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+0/brotli.v1.2.1.x86_64-apple-darwin.tar.gz"
 [[brotli]]
 arch = "x86_64"
-git-tree-sha1 = "a0bcb363c63bb9f55095bd322eda50ea35e6068f"
+git-tree-sha1 = "0f22ae7a37319f60dcfdbf98f781d97598e9f9b7"
 libc = "glibc"
 os = "linux"
 
     [[brotli.download]]
-    sha256 = "909887dd383605d4aac09e6592fa4cd794883b2ebf5fbc69db372f45510ebd26"
-    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.0+0/brotli.v1.2.0.x86_64-linux-gnu.tar.gz"
+    sha256 = "6800e21325d203fbb212bf9ad8554abe2d1991252b7852a291cd758098dd98a9"
+    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+0/brotli.v1.2.1.x86_64-linux-gnu.tar.gz"
 [[brotli]]
 arch = "x86_64"
-git-tree-sha1 = "7116089b23e5e81fbc2234d584ea15e56e0c5d6d"
+git-tree-sha1 = "6b1a6376137ed5fe222f9a0191856a3c7e128fff"
 libc = "musl"
 os = "linux"
 
     [[brotli.download]]
-    sha256 = "d950b236ff6c18e982926ac67f84bc4b12f25eb7712208a975c2ac2004727a86"
-    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.0+0/brotli.v1.2.0.x86_64-linux-musl.tar.gz"
+    sha256 = "e7d0868bb9ab34d723088f40ef2dd9fcfbc63e4d25b4d8bb102e5613e4402c20"
+    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+0/brotli.v1.2.1.x86_64-linux-musl.tar.gz"
 [[brotli]]
 arch = "x86_64"
-git-tree-sha1 = "963f986b1d666944b640be833dc9be889009cc9a"
+git-tree-sha1 = "a105b8dc8ac6d802c6ec28937ee743f6f1f85aa9"
 os = "freebsd"
 
     [[brotli.download]]
-    sha256 = "b88b2da1afbc8608cfbc83d7a189007ec02f61631b08bb501c531932e9e2ad0b"
-    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.0+0/brotli.v1.2.0.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "bcdfec13206acf74ca72093656acf8088a4a7b0fc42ddd6b987335b110cf12a9"
+    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+0/brotli.v1.2.1.x86_64-unknown-freebsd.tar.gz"
 [[brotli]]
 arch = "x86_64"
-git-tree-sha1 = "080d6343b3ddff48cab0d2d2501de5b39cd4445a"
+git-tree-sha1 = "926f7acae2a2b12faac408b9ac0e5b17252a969a"
 os = "windows"
 
     [[brotli.download]]
-    sha256 = "8f71ce586ded099529e5fc9d9a3f698d67357af48661bb2c582f5689ae96a595"
-    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.0+0/brotli.v1.2.0.x86_64-w64-mingw32.tar.gz"
+    sha256 = "224ba34c68038d17651095d0df1ee305c92f72490759df74664bfdb9e2970f63"
+    url = "https://github.com/JuliaBinaryWrappers/brotli_jll.jl/releases/download/brotli-v1.2.1+0/brotli.v1.2.1.x86_64-w64-mingw32.tar.gz"

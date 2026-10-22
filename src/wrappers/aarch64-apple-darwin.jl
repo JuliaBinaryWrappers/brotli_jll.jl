@@ -2,27 +2,27 @@
 export brotli, libbrotlicommon, libbrotlidec, libbrotlienc
 
 JLLWrappers.@generate_wrapper_header("brotli")
-JLLWrappers.@declare_library_product(libbrotlicommon, "@rpath/libbrotlicommon.1.dylib")
 JLLWrappers.@declare_library_product(libbrotlidec, "@rpath/libbrotlidec.1.dylib")
+JLLWrappers.@declare_library_product(libbrotlicommon, "@rpath/libbrotlicommon.1.dylib")
 JLLWrappers.@declare_library_product(libbrotlienc, "@rpath/libbrotlienc.1.dylib")
 JLLWrappers.@declare_executable_product(brotli)
 function __init__()
     JLLWrappers.@generate_init_header()
     JLLWrappers.@init_library_product(
-        libbrotlicommon,
-        "lib/libbrotlicommon.1.2.0.dylib",
+        libbrotlidec,
+        "lib/libbrotlidec.1.2.1.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
-        libbrotlidec,
-        "lib/libbrotlidec.1.2.0.dylib",
+        libbrotlicommon,
+        "lib/libbrotlicommon.1.2.1.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libbrotlienc,
-        "lib/libbrotlienc.1.2.0.dylib",
+        "lib/libbrotlienc.1.2.1.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
